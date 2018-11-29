@@ -11,7 +11,7 @@
 
 ## Dan Brown Discovery Matrix
 
-* Discovery Matrix 
+* ![](ux-field-guide/XX-XX-Matrix-Final.png)
 
 ## Double Diamond Model
 
